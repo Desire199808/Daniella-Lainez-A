@@ -1,6 +1,6 @@
 # 👋 ¡Hola! Soy Daniella Lainez  
 
-🎓 Arquitecta | 📊 Data Analytics (en proceso)  
+🎓 Arquitecta | 📊 Data Analyst (en proceso)  
 📍 Guayaquil, Ecuador  
 
 ---
